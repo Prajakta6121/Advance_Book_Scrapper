@@ -1,0 +1,19 @@
+## Advanced Book Scraper using Python
+
+Developed an advanced web scraping application using Python to extract detailed book information from BooksToScrape.com. The scraper navigates through multiple catalogue pages and individual book pages to collect book titles, prices, availability, ratings, descriptions, categories, and URLs.
+
+The project uses **Requests** and **BeautifulSoup** for web scraping, **SQLite** for structured data storage, and **URL joining** for handling book links. It supports user-defined page limits, automated extraction of book details, request delays to reduce server load, and database management for storing scraped data.
+
+### Features
+
+- Scrapes books from multiple catalogue pages.
+- Extracts detailed book information, including title, price, availability, rating, description, category and URL.
+- Supports user-defined page limits.
+- Uses BeautifulSoup for HTML parsing.
+- Stores extracted data in an SQLite database.
+- Implements request delays to avoid sending requests too rapidly.
+- Automatically creates and updates the database table.
+
+### Technologies Used
+
+Python | Requests | BeautifulSoup | SQLite | CSV Module | Web Scraping
